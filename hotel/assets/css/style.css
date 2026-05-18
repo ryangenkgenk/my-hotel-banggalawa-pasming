@@ -1,0 +1,202 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= BODY ================= */
+body{
+    background: linear-gradient(135deg,#eef2ff,#f5f7ff);
+    min-height: 100vh;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+
+    width: 360px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+/* ================= LOGO ================= */
+.logo-login{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-login img{
+
+    width: 95px;
+    height: 95px;
+
+    object-fit: cover;
+
+    border-radius: 16px;
+
+    background: white;
+
+    padding: 5px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ================= TITLE ================= */
+.container h2{
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+
+    font-size: 28px;
+}
+
+/* ================= INPUT ================= */
+.input-group{
+    margin-bottom: 18px;
+}
+
+.input-group input{
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #dcdde1;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+    background: #f8fbff;
+}
+
+.input-group input:focus{
+
+    border-color: #4e73df;
+
+    box-shadow: 0 0 5px rgba(78,115,223,0.3);
+
+    background: white;
+}
+
+/* ================= BUTTON UMUM ================= */
+.btn{
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    opacity: 0.95;
+    transform: translateY(-2px);
+}
+
+/* ================= BUTTON LOGIN ================= */
+.btn-login{
+
+    background: linear-gradient(135deg,#4e73df,#224abe);
+}
+
+/* ================= BUTTON REGISTER ================= */
+.btn-register{
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(135deg,#4e73df,#224abe);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-register:hover{
+
+    opacity: 0.95;
+
+    transform: translateY(-2px);
+}
+
+/* ================= LINK ================= */
+.link{
+
+    display: block;
+
+    text-align: center;
+
+    margin-top: 18px;
+
+    color: #4e73df;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+.link:hover{
+    text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 480px){
+
+    .container{
+
+        width: 92%;
+
+        padding: 28px;
+    }
+
+    .container h2{
+        font-size: 24px;
+    }
+}

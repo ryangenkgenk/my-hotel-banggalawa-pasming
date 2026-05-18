@@ -1,0 +1,341 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f6fa;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+    width: 230px;
+    height: 100vh;
+    background: linear-gradient(180deg, #4e73df, #224abe);
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+}
+
+/* ================= LOGO ================= */
+.sidebar-top{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.logo-kecil{
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: white;
+    padding: 4px;
+}
+
+.logo-text h2{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+
+.logo-text p{
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+}
+
+/* ================= MENU ================= */
+.sidebar ul{
+    list-style: none;
+    padding: 20px;
+}
+
+.sidebar ul li{
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a{
+    display: block;
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.sidebar ul li a:hover{
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px);
+}
+
+/* ================= MAIN ================= */
+.main{
+    margin-left: 230px;
+    padding: 25px;
+}
+
+/* ================= TOPBAR ================= */
+.topbar{
+    background: white;
+    padding: 18px 20px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    font-size: 16px;
+}
+
+/* ================= CARD ================= */
+.card-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.card{
+    flex: 1;
+    min-width: 220px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card span{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.card h2{
+    margin-top: 10px;
+    font-size: 22px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+/* ================= WARNA CARD ================= */
+.blue{
+    background: #4e73df;
+}
+
+.green{
+    background: #1cc88a;
+}
+
+.orange{
+    background: #f6c23e;
+}
+
+.red{
+    background: #e74a3b;
+}
+
+.purple{
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* ================= HEADER TABLE ================= */
+.table-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.table-header h3{
+    font-size: 32px;
+}
+
+/* ================= BUTTON ================= */
+.btn{
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover{
+    opacity: 0.9;
+}
+
+.btn-tambah{
+    background: #1cc88a;
+}
+
+.btn-edit{
+    background: #f6c23e;
+}
+
+.btn-hapus{
+    background: #e74a3b;
+}
+
+/* ================= TABLE ================= */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+th{
+    background: #4e73df;
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+}
+
+td{
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    font-size: 14px;
+}
+
+tr:hover{
+    background: #f1f4ff;
+}
+
+/* ================= FORM TAMBAH & EDIT ================= */
+
+.form-box{
+
+    width: 450px;
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    margin: 40px auto;
+}
+
+.form-box h2{
+
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.form-group{
+
+    margin-bottom: 18px;
+}
+
+.form-group label{
+
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input,
+.form-group select{
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+
+    border-color: #4e73df;
+}
+
+.btn-submit{
+
+    width: 100%;
+
+    padding: 12px;
+
+    background: #4e73df;
+
+    border: none;
+
+    color: white;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-submit:hover{
+
+    background: #224abe;
+}
+
+.back-link{
+
+    display: block;
+
+    text-align: center;
+
+    margin-top: 18px;
+
+    text-decoration: none;
+
+    color: #4e73df;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px){
+
+    .sidebar{
+        width: 200px;
+    }
+
+    .main{
+        margin-left: 200px;
+    }
+
+    .card-container{
+        flex-direction: column;
+    }
+
+    .table-header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .form-box{
+        width: 95%;
+    }
+}
